@@ -7,7 +7,7 @@ Vibe Coding 課程期中報告作品。以「營收加速成長＋股價轉強�
 
 ## 下載
 
-到右側 **Releases** 下載 `股市沙盒-Setup-1.8.25.exe`。
+到右側 **Releases** 下載 `股市沙盒-Setup.exe`。
 
 ## 安裝時出現「Windows 已保護您的電腦」怎麼辦？
 
@@ -20,7 +20,7 @@ Vibe Coding 課程期中報告作品。以「營收加速成長＋股價轉強�
 如果想確認檔案沒有被竄改，可以在 PowerShell 執行：
 
 ```powershell
-Get-FileHash .\股市沙盒-Setup-1.8.25.exe -Algorithm SHA256
+Get-FileHash .\股市沙盒-Setup.exe -Algorithm SHA256
 ```
 
 結果應為：`7D4AFD252398CC6C1C8D8F1B0CC8DA00E0A410818F8ED4169BF30E6670CBC45B`
